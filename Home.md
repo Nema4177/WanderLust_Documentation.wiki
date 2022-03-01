@@ -1,0 +1,1 @@
+#Requst and response for places from Query Service
